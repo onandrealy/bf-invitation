@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Invitation 💌</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #fceef2;
+            font-family: Georgia, serif;
+        }
+
+        .card {
+            width: 350px;
+            padding: 45px 30px;
+            background: white;
+            text-align: center;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+        }
+
+        .heart {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #c76b7c;
+            font-size: 30px;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .date {
+            margin: 25px 0;
+            padding: 15px;
+            background: #fff5f7;
+            border-radius: 15px;
+        }
+
+        button {
+            border: none;
+            padding: 13px 25px;
+            border-radius: 30px;
+            background: #d98295;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="heart">💌</div>
+
+        <h1>A Little Invitation</h1>
+
+        <p>
+            To my favourite bb,
+        </p>
+
+        <p>
+            I have a little question for you...
+            <br>
+            Would you like to go on a date with me? ❤️
+        </p>
+
+        <div class="date">
+            📅 <b>22 August 2026</b>
+            <br><br>
+            ⏰ To be confirm
+            <br><br>
+            📍 601288
+        </div>
+
+        <button onclick="sayYes()">
+            YES ❤️
+        </button>
+
+        <button onclick="sayNONOONLYYES()">
+            NO NO ONLY YES ❤️
+        </button>
+
+    </div>
+
+    <script>
+        function sayYes() {
+            alert("Yay! It's a date! 🥰❤️");
+        }
+    </script>
+
+    <script>
+        function sayNONOONLYYES() {
+            alert("Yay! It's a date! 🥰❤️");
+        }
+    </script>
+
+</body>
+</html>
